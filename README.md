@@ -1,37 +1,66 @@
-# Olá! Eu sou o Thiago Borges 👋
+# 👨‍💻 Olá! Eu sou o Thiago Borges
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**  
-💻 Estudando **Python e SQL**, com foco em desenvolvimento Backend.
+🐍 Focado em **Desenvolvimento Backend com Python**  
+💡 Gosto de aprender criando projetos e resolvendo problemas com programação.
 
-## Sobre mim
+---
 
-Atualmente estou desenvolvendo minha base em programação e banco de dados por meio de estudos e projetos práticos. Gosto de aprender construindo sistemas e buscando melhorar a organização, a validação de dados e o tratamento de erros no código.
+## 🚀 Tecnologias e conhecimentos
 
-## Tecnologias e conhecimentos
+**Linguagem**
+- Python
 
-- **Linguagem:** Python
-- **Banco de dados:** SQL e SQLite
-- **Conceitos:** Programação Orientada a Objetos (POO) e operações CRUD
-- **Ferramentas:** Git, GitHub e GitHub Desktop
+**Banco de dados**
+- SQLite
+- SQL
 
-## Projetos
+**Conceitos**
+- Programação Orientada a Objetos (POO)
+- CRUD
+- Herança e classes abstratas
+- Tratamento de exceções
 
-### 📚 [Sistema de Biblioteca em Python](https://github.com/thiagobgmartins07-source/sistema-biblioteca-python)
-Sistema de gerenciamento de biblioteca desenvolvido em Python e SQLite, com cadastro, busca, atualização, exclusão e controle de empréstimos e devoluções.
+**Ferramentas**
+- Git
+- GitHub
+- PyCharm
+- VS Code
 
-### ⚔️ [Sistema de Batalha RPG](https://github.com/thiagobgmartins07-source/sistema-de-batalha-rpg)
-Simulação de batalhas entre personagens em Python, utilizando Programação Orientada a Objetos, herança, classes abstratas e a biblioteca Rich.
+---
 
-### 👥 [Sistema de Cadastro de Pessoas](https://github.com/thiagobgmartins07-source/sistema-cadastro-pessoas)
-Sistema CRUD desenvolvido em Python e SQLite para cadastro, consulta, atualização e exclusão de pessoas.
+## 📂 Projetos em destaque
 
-## Atualmente estudando
+### 📚 Sistema de Biblioteca
+Sistema desenvolvido em Python e SQLite para gerenciamento de livros, empréstimos e devoluções.
 
-- Aprofundamento em Python
+[🔗 Acessar projeto](https://github.com/thiagobgmartins07-source/sistema-biblioteca-python)
+
+### ⚔️ Sistema de Batalha RPG
+Simulação de batalhas entre personagens utilizando Python, POO, herança, classes abstratas e Rich.
+
+[🔗 Acessar projeto](https://github.com/thiagobgmartins07-source/sistema-de-batalha-rpg)
+
+### 👥 Sistema de Cadastro de Pessoas
+Sistema CRUD desenvolvido em Python e SQLite para cadastrar, consultar, atualizar e excluir pessoas.
+
+[🔗 Acessar projeto](https://github.com/thiagobgmartins07-source/sistema-cadastro-pessoas)
+
+---
+
+## 📚 Atualmente estudando
+
+- Aprimoramento em Python
 - Banco de dados e SQL
 - Desenvolvimento Backend
+- APIs e integração de sistemas
 
-## Contato
+---
 
-- [LinkedIn](https://www.linkedin.com/in/thiago-bg-mts/)
-- [GitHub](https://github.com/thiagobgmartins07-source)
+## 🎯 Objetivo
+
+Conquistar minha primeira oportunidade na área de tecnologia, evoluindo como desenvolvedor Backend Python e colocando meus conhecimentos em prática.
+
+---
+
+**Obrigado por visitar meu perfil!** 🚀
