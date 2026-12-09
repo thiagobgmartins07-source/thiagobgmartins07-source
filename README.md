@@ -2,10 +2,12 @@
 
 # Olá! Eu sou Thiago Borges 👋
 
-**Estudante de Análise e Desenvolvimento de Sistemas**  
-**Foco em Desenvolvimento Backend com Python**
+**Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Backend Python em formação**
 
-Construindo projetos para desenvolver minhas habilidades em programação, lógica e banco de dados.
+Tenho desenvolvido projetos práticos com Python e SQLite para aprimorar minha lógica de programação, organização de código e manipulação de dados.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thiagobgmartins07-source)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-bg-mts/)
 
 </div>
 
@@ -13,11 +15,11 @@ Construindo projetos para desenvolver minhas habilidades em programação, lógi
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
-- 🐍 Estudando Python e desenvolvimento Backend.
-- 🗄️ Praticando banco de dados com SQL e SQLite.
-- 💡 Desenvolvendo projetos próprios para consolidar meus conhecimentos.
-- 🎯 Em busca da minha primeira oportunidade na área de tecnologia.
+- 🎓 Graduando em Análise e Desenvolvimento de Sistemas (ADS).
+- 🐍 Foco de estudo em Python e desenvolvimento Backend.
+- 🗄️ Praticando SQL e persistência de dados com SQLite.
+- 🧩 Desenvolvendo aplicações de terminal com funcionalidades CRUD e Programação Orientada a Objetos.
+- 🎯 Em busca da primeira oportunidade profissional na área de tecnologia.
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -33,27 +35,24 @@ Construindo projetos para desenvolver minhas habilidades em programação, lógi
 
 </div>
 
-**Conhecimentos atuais:** Python, SQL, SQLite, CRUD, Programação Orientada a Objetos (POO), herança, classes abstratas e tratamento de exceções.
+**Conhecimentos praticados:** Python, funções, módulos, tratamento de exceções, POO, herança, classes abstratas, SQL, SQLite e operações CRUD.
 
 ## 🚀 Projetos em destaque
 
-### 📚 [Sistema de Biblioteca](https://github.com/thiagobgmartins07-source/sistema-biblioteca-python)
-Aplicação desenvolvida em Python e SQLite para gerenciar livros, empréstimos e devoluções.
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [📚 Sistema de Biblioteca](https://github.com/thiagobgmartins07-source/sistema-biblioteca-python) | Cadastro, consulta, atualização e exclusão de livros, além de empréstimos e devoluções. | Python, SQLite, POO |
+| [⚔️ Sistema de Batalha RPG](https://github.com/thiagobgmartins07-source/sistema-de-batalha-rpg) | Simulação de batalhas entre personagens com ataques, dano e recuperação de vida. | Python, POO, ABC, Rich |
+| [👥 Sistema de Cadastro de Pessoas](https://github.com/thiagobgmartins07-source/sistema-cadastro-pessoas) | Aplicação CRUD para cadastrar, consultar, atualizar e excluir pessoas. | Python, SQLite, SQL |
 
-### ⚔️ [Sistema de Batalha RPG](https://github.com/thiagobgmartins07-source/sistema-de-batalha-rpg)
-Projeto em Python com Programação Orientada a Objetos, herança, classes abstratas e biblioteca Rich.
+## 📚 Atualmente estudando
 
-### 👥 [Sistema de Cadastro de Pessoas](https://github.com/thiagobgmartins07-source/sistema-cadastro-pessoas)
-Sistema CRUD em Python e SQLite para cadastrar, consultar, atualizar e excluir registros de pessoas.
+- Aprofundamento em Python e boas práticas.
+- Banco de dados relacionais e SQL.
+- JSON e integração com APIs.
+- Desenvolvimento Backend com FastAPI.
 
-## 📖 Próximos passos
-
-- Aprofundar os conhecimentos em Python e SQL.
-- Estudar JSON e consumo de APIs REST.
-- Avançar para desenvolvimento Backend com FastAPI.
-- Criar projetos cada vez mais completos.
-
-## 📊 GitHub
+## 📊 Atividade no GitHub
 
 <div align="center">
 
@@ -67,6 +66,6 @@ Sistema CRUD em Python e SQLite para cadastrar, consultar, atualizar e excluir r
 
 <div align="center">
 
-**Obrigado por visitar meu perfil!** 🚀
+**Obrigado pela visita!** 🚀
 
 </div>
