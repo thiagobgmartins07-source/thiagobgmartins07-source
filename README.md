@@ -1,50 +1,43 @@
+<div align="center">
+
 # 👨‍💻 Olá! Eu sou o Thiago Borges
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**  
-🐍 Focado em **Desenvolvimento Backend com Python**  
-💡 Gosto de aprender criando projetos e resolvendo problemas com programação.
+**Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Python em formação**
+
+Buscando evoluir em **Backend com Python**, banco de dados e desenvolvimento de sistemas.
+
+</div>
 
 ---
 
-## 🚀 Tecnologias e conhecimentos
+## 🚀 Tecnologias e ferramentas
 
-**Linguagem**
-- Python
+<div align="center">
 
-**Banco de dados**
-- SQLite
-- SQL
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
 
-**Conceitos**
-- Programação Orientada a Objetos (POO)
-- CRUD
-- Herança e classes abstratas
-- Tratamento de exceções
+</div>
 
-**Ferramentas**
-- Git
-- GitHub
-- PyCharm
-- VS Code
+**Conhecimentos:** Python, SQL, SQLite, CRUD, Programação Orientada a Objetos (POO), herança, classes abstratas e tratamento de exceções.
 
 ---
 
 ## 📂 Projetos em destaque
 
-### 📚 Sistema de Biblioteca
-Sistema desenvolvido em Python e SQLite para gerenciamento de livros, empréstimos e devoluções.
+### 📚 [Sistema de Biblioteca](https://github.com/thiagobgmartins07-source/sistema-biblioteca-python)
+Sistema em Python e SQLite para gerenciamento de livros, empréstimos e devoluções.
 
-[🔗 Acessar projeto](https://github.com/thiagobgmartins07-source/sistema-biblioteca-python)
-
-### ⚔️ Sistema de Batalha RPG
+### ⚔️ [Sistema de Batalha RPG](https://github.com/thiagobgmartins07-source/sistema-de-batalha-rpg)
 Simulação de batalhas entre personagens utilizando Python, POO, herança, classes abstratas e Rich.
 
-[🔗 Acessar projeto](https://github.com/thiagobgmartins07-source/sistema-de-batalha-rpg)
-
-### 👥 Sistema de Cadastro de Pessoas
-Sistema CRUD desenvolvido em Python e SQLite para cadastrar, consultar, atualizar e excluir pessoas.
-
-[🔗 Acessar projeto](https://github.com/thiagobgmartins07-source/sistema-cadastro-pessoas)
+### 👥 [Sistema de Cadastro de Pessoas](https://github.com/thiagobgmartins07-source/sistema-cadastro-pessoas)
+Sistema CRUD em Python e SQLite para cadastrar, consultar, atualizar e excluir pessoas.
 
 ---
 
@@ -57,10 +50,24 @@ Sistema CRUD desenvolvido em Python e SQLite para cadastrar, consultar, atualiza
 
 ---
 
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=thiagobgmartins07-source&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=thiagobgmartins07-source&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
 ## 🎯 Objetivo
 
 Conquistar minha primeira oportunidade na área de tecnologia, evoluindo como desenvolvedor Backend Python e colocando meus conhecimentos em prática.
 
----
+<div align="center">
 
 **Obrigado por visitar meu perfil!** 🚀
+
+</div>
